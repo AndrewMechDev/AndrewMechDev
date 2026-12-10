@@ -23,6 +23,11 @@
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Audio Wave Divider" />
 </div>
+
+<p align="center">
+  <img src="https://img.shields.io/github/license/AndrewMechDev/AndrewMechDev?style=for-the-badge&color=00FFFF&labelColor=0d1117" alt="MIT License"/>
+</p>
+
 <div align="center">
   <h3>
     <img src="./assets/devit.gif" width="30" align="absmiddle" alt="Dev GIF"> 
@@ -196,4 +201,18 @@
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=0:FF00FF,100:00FFFF" alt="Footer" />
+</div>
+
+<br>
+<h3 align="center">🙏 Acknowledgments & Credits</h3>
+<div align="center">
+  <sub>
+    Profile assets & analytics powered by open-source logic from:
+    <br>
+    <a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a> •
+    <a href="https://github.com/DenverCoder1/github-readme-streak-stats">Streak Stats</a> •
+    <a href="https://github.com/ashutosh00710/github-readme-activity-graph">Activity Graph</a> •
+    <a href="https://github.com/Platane/snk">Snk</a> •
+    <a href="https://github.com/abozanona/pacman-contribution-graph">Pacman Graph</a>
+  </sub>
 </div>
