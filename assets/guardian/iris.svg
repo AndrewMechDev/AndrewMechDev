@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 64" width="1280" height="128"
+     role="img" aria-labelledby="title desc">
+  <title id="title">The Watcher’s iris</title>
+  <desc id="desc">An amber eye blinks inside a brass astrolabe. Cyan and magenta signals travel outward along its circuitry.</desc>
+  <style>
+    @keyframes blink {
+      0%, 55%, 62%, 100% { transform: scaleY(1) }
+      58%, 59% { transform: scaleY(.08) }
+    }
+    @keyframes look {
+      0%, 12%, 47%, 62%, 100% { transform: translateX(0) }
+      17%, 28% { transform: translateX(-2px) }
+      72%, 86% { transform: translateX(2px) }
+    }
+    @keyframes charge {
+      0%, 57% { stroke-dashoffset: 24 }
+      92%, 100% { stroke-dashoffset: -271 }
+    }
+    @keyframes revolve { to { transform: rotate(360deg) } }
+    @keyframes glint { 0%, 87%, 100% { opacity: .4 } 93% { opacity: 1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .lids { animation: blink 6s ease-in-out infinite }
+      .iris { animation: look 6s ease-in-out infinite }
+      .signal { animation: charge 6s linear infinite }
+      .dial { animation: revolve 90s linear infinite }
+      .star { animation: glint 6s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="brass" x2="0" y2="1">
+      <stop stop-color="#fff8b2"/><stop offset=".3" stop-color="#ffb64f"/>
+      <stop offset=".56" stop-color="#c05720"/><stop offset=".73" stop-color="#ffe48c"/>
+      <stop offset="1" stop-color="#aa3832"/>
+    </linearGradient>
+    <radialGradient id="ember">
+      <stop stop-color="#fff7af"/><stop offset=".42" stop-color="#ffb518"/>
+      <stop offset=".72" stop-color="#ff3613"/><stop offset="1" stop-color="#9c0529"/>
+    </radialGradient>
+    <pattern id="scan" width="2" height="3" patternUnits="userSpaceOnUse">
+      <path d="M0 0h2v1H0z" fill="#9454e9" opacity=".22"/>
+    </pattern>
+    <path id="circuit" d="M62 0h30l5-5h25l9 9h59l8-8h32l4 4h69"/>
+    <g id="arm" shape-rendering="crispEdges">
+      <path fill="#08051d" d="M18-10h44l3 3h20l5-5h42l5 5h49l4-4h52l5 5h53l5-5h9v7l-4 4 4 4v7h-9l-5-5h-70l-5 5h-44l-3-3h-45l-5 5H77l-6-6H54l-4 4H18Z"/>
+      <path fill="url(#scan)" d="M36-6h267V6H36z"/>
+      <path fill="none" stroke="#813885" d="M58-8h25l6-6h44l4 4h49m9-3h47l5 5h32M60 10h10l5 5h57l4-4h26m9 0h6l3 3h46l6-6h35"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" d="M58-4h28l6-6h38l5 5h53l4-4h48l5 5h56l5-5h6v4l-5 5 5 5v4h-6l-5-5h-72l-5 5h-41l-3-3h-48l-5 5H79l-6-6H56"/>
+      <use href="#circuit" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".65"/>
+      <use href="#circuit" class="signal" fill="none" stroke="#fffbdc" stroke-width="2" stroke-dasharray="19 300" stroke-dashoffset="24"/>
+      <path fill="url(#brass)" d="M61-2h4v4h-4zM98-7h4v4h-4zM122-7h4v4h-4zM165 2h4v4h-4zM211-6h4v4h-4zM270-2h4v4h-4z"/>
+      <path fill="currentColor" d="M88 1h2v5h-2zM93 1h2v5h-2zM98 1h2v5h-2zM103 1h2v5h-2zM108 1h2v5h-2zM113 1h2v5h-2zM196 3h18v2h-18zM217 3h5v2h-5z"/>
+      <path fill="#f8df99" d="M143-2h9v1h-9zM155-2h3v1h-3zM295-1h4v2h-4z"/>
+      <path fill="#0b061e" stroke="currentColor" stroke-width="1.5" d="M249 0l8-8 8 8-8 8zM141 0l-7-7-7 7 7 7Z"/>
+      <path class="star" fill="#fff9df" d="M256-5h2v4h3v2h-3v4h-2V1h-3v-2h3zM133-2h2v4h-2zM306-2h3v4h-3z"/>
+    </g>
+    <g id="wing">
+      <path fill="#0c0721" stroke="#bc4b35" d="M18-14h21l6-5h27l-8 8h-5l-6 6h-7L31 5H18Z"/>
+      <path fill="url(#brass)" d="M22-12h18l6-5h22l-3 3H47l-6 5H22zM28-6h13l7-6h11l-3 3h-7l-6 6H28zM24 0h18l6-5h6l-9 8H24Z"/>
+      <path fill="#fff2b6" d="M47-17h20v1H47zM51-12h7v1h-7zM26-6h11v1H26Z"/>
+      <path fill="none" stroke="#da6c3a" d="M23 6h21l8 7h18m-45-3h14l7 7h11"/>
+      <path fill="#ffc967" d="M67 11h4v4h-4zM55 15h4v4h-4z"/>
+    </g>
+  </defs>
+
+  <g transform="translate(320 32)">
+    <use href="#arm" color="#ff168f"/>
+    <use href="#arm" color="#04e8fa" transform="scale(-1 1)"/>
+    <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+
+    <!-- A fixed equilateral sight inside the moving chapter ring. -->
+    <circle r="30" fill="#0a061c" stroke="#ab382f" stroke-width="1.5"/>
+    <g class="dial" fill="none">
+      <circle r="27.5" stroke="#ffb558" stroke-width="3.5" stroke-dasharray="1 3.32"/>
+      <circle r="24.9" stroke="#f45a51" stroke-width="1.5" stroke-dasharray="9 4.04"/>
+      <path stroke="#ffca63" d="M0-26 26 0 0 26-26 0ZM-18-18H18V18H-18Z"/>
+    </g>
+    <circle r="22.5" fill="#140a28" stroke="url(#brass)" stroke-width="1.7"/>
+    <path fill="#260b37" stroke="url(#brass)" stroke-width="2" d="M0-25 23 15H-23Z"/>
+    <path fill="none" stroke="#df6341" d="M0-19 18 12H-18Z"/>
+    <path fill="#ffba4c" d="M0-31 3-27 0-23-3-27ZM0 31l-3-4 3-4 3 4ZM-31 0l4-3 4 3-4 3ZM31 0l-4-3-4 3 4 3Z"/>
+
+    <g transform="translate(0 3)">
+      <path fill="#060315" stroke="url(#brass)" stroke-width="1.6" d="M-20 0Q0-23 20 0Q0 21-20 0Z"/>
+      <g class="lids">
+        <path fill="url(#ember)" d="M-17 0Q0-18 17 0Q0 17-17 0Z"/>
+        <g class="iris">
+          <circle r="7.4" fill="url(#ember)" stroke="#ffca50"/>
+          <circle r="5.4" fill="none" stroke="#fff28d" stroke-width="1.8" stroke-dasharray=".8 1"/>
+          <path fill="#2f0015" d="M0-7Q5 0 0 7Q-5 0 0-7Z"/>
+          <path fill="#fffad3" d="M-4-4h2v2h-2zM2 2h1v2H2z"/>
+        </g>
+      </g>
+      <path fill="#ffcd69" d="M-1-18h2v4h-2zM-7-14h2v2h-2zM5-14h2v2H5Z"/>
+    </g>
+  </g>
+</svg>

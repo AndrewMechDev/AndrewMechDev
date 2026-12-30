@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 112" width="1536" height="336"
+     role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Vespers over the Andes</title>
+  <desc id="desc">An emerald scarab follows a constellation through a golden eclipse. Below, the last light catches a snowy volcano and the domes of a hillside city.</desc>
+  <style>
+    @keyframes crossing {
+      0%, 10% { opacity: 0; transform: translate(198px, 20px) scale(.25) }
+      17% { opacity: 1; transform: translate(226px, 29px) scale(.65) }
+      32% { transform: translate(276px, 17px) scale(.85) }
+      45%, 59% { transform: translate(330px, 30px) scale(1) }
+      72% { transform: translate(383px, 16px) scale(.85) }
+      85% { opacity: 1; transform: translate(420px, 31px) scale(.6) }
+      93%, 100% { opacity: 0; transform: translate(456px, 20px) scale(.18) }
+    }
+    @keyframes flutter { 50% { transform: scaleY(.55) } }
+    @keyframes flare { 0%, 39%, 70%, 100% { opacity: .38 } 50%, 56% { opacity: 1 } }
+    @keyframes twinkle { 0%, 100% { opacity: .45 } 50% { opacity: 1 } }
+    @keyframes turn { to { transform: rotate(360deg) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .scarab { animation: crossing 14s linear infinite }
+      .wings { animation: flutter .56s steps(5) infinite }
+      .corona { animation: flare 14s ease-in-out infinite }
+      .zodiac { animation: turn 100s linear infinite }
+      .near { animation: twinkle 4s ease-in-out infinite }
+      .far { animation: twinkle 5.5s ease-in-out -2s infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#050316"/><stop offset=".42" stop-color="#160b3c"/>
+      <stop offset=".7" stop-color="#361458"/><stop offset=".89" stop-color="#ae196d"/>
+      <stop offset="1" stop-color="#ff6b85"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ff8d24"/><stop offset=".38" stop-color="#ff4058"/>
+      <stop offset=".68" stop-color="#e91677" stop-opacity=".34"/><stop offset="1" stop-color="#ff0a68" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#fff8b3"/><stop offset=".35" stop-color="#ffbd3d"/>
+      <stop offset=".7" stop-color="#f46433"/><stop offset="1" stop-color="#941735"/>
+    </linearGradient>
+    <pattern id="scan" width="2" height="3" patternUnits="userSpaceOnUse">
+      <path fill="#090526" d="M0 0h2v1H0z"/>
+    </pattern>
+    <g id="star">
+      <path fill="#154fdd" d="M-1-3h2v2h2v2H1v2h-2V1h-2v-2h2Z"/>
+      <path fill="#73ffff" d="M0-4h1v4h4v1H1v4H0V1h-4V0h4Z"/>
+      <path fill="#fff" d="M-1-1h3v3h-3z"/>
+    </g>
+    <g id="terrace">
+      <path fill="#1c123d" d="M0 23V6h10V3h7v4h5V2h9v5h8v3h6V0h9v5h6v2h8v16Z"/>
+      <path fill="#4e214f" d="M0 7h8v12H0zM10 4h4v12h-4zM22 3h6v10h-6zM31 8h5v6h-5zM45 1h6v13h-6zM54 6h4v10h-4zM60 8h5v7h-5z"/>
+      <path fill="#b9346a" d="M0 6h9v1H0zM10 3h7v1h-7zM21 2h10v1H21zM45 0h9v1h-9zM54 5h6v1h-6zM60 7h8v1h-8z"/>
+      <path fill="#ff466f" d="M1 8h2v2H1zM6 8h1v2H6zM10 10h2v2h-2zM15 5h1v2h-1zM19 9h1v2h-1zM23 5h1v2h-1zM26 9h2v2h-2zM32 10h2v2h-2zM40 12h2v2h-2zM46 3h2v2h-2zM50 7h2v2h-2zM55 8h2v2h-2zM61 12h2v2h-2z"/>
+      <path fill="#ffc170" d="M4 8h1v2H4zM11 5h2v2h-2zM18 13h2v2h-2zM26 5h2v2h-2zM29 6h1v2h-1zM37 11h1v2h-1zM49 3h1v2h-1zM46 8h2v2h-2zM58 9h1v1h-1zM63 9h1v2h-1z"/>
+    </g>
+    <g id="dome">
+      <path fill="#090821" d="M0 40V19h-2v-3h3V9h2V6h3V4h3V0h2v4h3v2h3v3h2v7h3v3h-2v21Z"/>
+      <path fill="#663366" d="M2 39V19h16v20zM3 16v-5h2V8h3V6h4v2h3v3h2v5Z"/>
+      <path fill="#ec5899" d="M3 12h2V9h2V7h3v2H8v3H6v4H3zM11 7h2v2h2v2h-2v-1h-2zM0 17h19v1H0zM1 19h3v15H1z"/>
+      <path fill="#ae8bcb" d="M6 20h10v13H6zM1 34h18v2H1Z"/>
+      <path fill="#130c2a" d="M7 33v-9h1v-2h2v2h1v9zM13 33v-9h1v-2h2v2h1v9Z"/>
+      <path fill="#ffac53" d="M8 26h2v6H8zM14 26h2v6h-2zM9 1h2v3H9Z"/>
+      <path fill="#ffedbe" d="M9 26h1v5H9zM15 26h1v5h-1zM5 10h1v3H5Z"/>
+    </g>
+    <g id="pinion">
+      <path fill="#170b29" stroke="#fa942f" d="M4-2 10-8H19L26-13 24-5 17 1H12L19 4 14 7H9L4 3Z"/>
+      <path fill="url(#metal)" d="M5-2 11-7H20L25-11 22-6 17-3H12L6 1ZM6 2H11L16 5H10Z"/>
+      <path fill="#6c1e56" d="M9-2h9l4-3-4 5h-7l-3 2Z"/>
+      <path fill="#fff5a5" d="M8-4h3v-2h7v1h-6v2H8zM19-7h2v2h-2Z"/>
+      <path fill="#31eafc" d="M11-1h6v1h-6zM18-3h2v1h-2zM10 3h3v1h-3Z"/>
+    </g>
+    <g id="corner">
+      <path fill="#ff0b85" d="M4 18V4h29v1H7v2h19v1H8v2H6v8Z"/>
+      <path fill="#33f5fa" d="M2 2h5v5H2zM10 10h3v3h-3zM35 4h6v1h-6z"/>
+      <path fill="#fff9dc" d="M3 3h2v2H3z"/>
+    </g>
+  </defs>
+
+  <!-- The constellation doubles as the scarab’s flight path. -->
+  <path fill="url(#sky)" d="M0 0h512v77H0z"/>
+  <path fill="#859dfd" d="M12 33h1v1h-1zM29 18h1v1h-1zM42 28h2v1h-2zM58 9h1v1h-1zM66 14h1v1h-1zM77 31h1v1h-1zM93 17h1v1h-1zM109 8h2v1h-2zM127 25h1v1h-1zM141 13h1v1h-1zM168 19h1v1h-1zM184 9h1v1h-1zM210 35h1v1h-1zM236 8h1v1h-1zM254 38h1v1h-1zM271 9h1v1h-1zM293 29h1v1h-1zM304 6h1v1h-1zM356 9h1v1h-1zM372 31h1v1h-1zM395 7h1v1h-1zM410 38h1v1h-1zM437 11h1v1h-1zM468 34h2v1h-2zM489 25h1v1h-1z"/>
+  <path fill="none" stroke="#3650a0" stroke-width=".8" d="M43 21 66 28 84 14 112 21 127 14M198 20 226 29 276 17 330 30 383 16 420 31 456 20"/>
+  <g class="near">
+    <use href="#star" x="43" y="21"/><use href="#star" x="84" y="14"/>
+    <use href="#star" x="198" y="20"/><use href="#star" x="276" y="17"/>
+    <use href="#star" x="420" y="31"/>
+  </g>
+  <g class="far">
+    <use href="#star" x="66" y="28"/><use href="#star" x="112" y="21"/>
+    <use href="#star" x="226" y="29"/><use href="#star" x="383" y="16"/>
+    <use href="#star" x="456" y="20"/>
+  </g>
+  <g transform="translate(330 30)">
+    <circle class="corona" r="52" fill="url(#halo)"/>
+    <g fill="none" shape-rendering="geometricPrecision">
+      <circle r="27" stroke="#ee555d" stroke-width=".7"/>
+      <circle class="zodiac" r="24" stroke="#ffbb4d" stroke-width="3" stroke-dasharray="1 5.28"/>
+      <circle r="20" stroke="#ff732d" stroke-width="2"/>
+      <circle r="18" fill="#09041e" stroke="#ffed93" stroke-width="1.8"/>
+      <path stroke="#b54248" stroke-width=".8" d="M0-27 24 13H-24ZM0 27 24-13H-24Z"/>
+    </g>
+    <path fill="#ffe78e" d="M-3-27 0-30 3-27 0-24ZM-29 0l2-2 2 2-2 2ZM29 0l-2-2-2 2 2 2Z"/>
+  </g>
+
+  <!-- Magenta cloud banks, a snow cap and the folds of the valley. -->
+  <path fill="#651963" d="M0 46h15v-3h9v-2h8v3h5v2h13v2H0zM62 51h13v-2h7v-3h7v2h9v3h20v2H62zM177 46h27v-2h9v-2h12v2h9v2h14v1h-71zM368 53h15v-2h7v-4h15v3h7v2h11v3h-55zM429 46h13v-3h15v-3h9v2h8v3h24v3h-69Z"/>
+  <path fill="#f51e81" d="M12 48h50v1H12zM43 52h29v2H43zM69 53h39v1H69zM200 47h41v1h-41zM188 52h19v-1h13v2h10v1h-42zM246 58h21v-2h17v2h13v2h-51zM375 55h40v1h-40zM436 49h31v1h-31Z"/>
+  <path fill="#241751" d="M0 52h11v2h5v3h7v2h8v3h8v2h9v2h19v-2h9v-2h11v-2h7v-3h11v-3h6v-2h7v-3h7v-3h6v-3h6v-3h5v-3h5v-4h13v3h5v3h6v3h5v3h7v3h5v2h7v3h6v2h9v3h7v2h11v3h10v2h15v3h14v3h37v-3h12v-3h11v-2h7v-3h9v-2h7v3h8v3h11v2h17v-2h11v-3h8v-3h11v-3h6v-2h8v-3h8v3h9v3h9v2h23v-3h22v-6h21v46H0Z"/>
+  <path fill="#342875" d="M70 67h14v-3h13v-4h11v-3h9v-3h9v-3h8v-3h7v-3h9v4h-5v4h-8v3h-13v3h-9v3h-11v3H92v3H70zM158 39h4v4h8v3h7v4h10v5h8v3h-11v-3h-8v-2h-9v-4h-4v-3h-5z"/>
+  <path fill="#7255bd" d="M95 59h9v-4h8v-3h7v-3h6v-3h6v-3h6v-3h5v-3h5v-4h13v3h5v3h6v3h5v3h7v3h6v3h7v2h-10v-2h-9v-3h-6v-2h-5v-3h-5v-2h-3v7h3v6h-3v-4h-4v-7h-4v5h-4v5h-3v-7h-6v3h-5v2h-8v3h-6v2h-8v2H95Z"/>
+  <path fill="#c190f7" d="M118 51h7v-4h6v-3h7v-4h5v-3h5v-4h12v3h5v3h5v3h5v2h-6v-2h-6v-2h-5v-2h-3v4h-3v-5h-3v4h-4v3h-5v2h-6v2h-8v3h-8Z"/>
+  <path fill="#fff7e8" d="M139 40h4v-3h5v-4h10v1h-8v4h-4v2h-4v2h-3z"/>
+  <path fill="#394ea8" d="M103 60h9v-2h6v2h-8v2h-7zM128 55h5v-3h5v2h-4v3h-6zM146 58h3v-6h3v4h-2v4h-4zM164 50h3v3h4v3h-4v-2h-3zM177 54h5v3h4v2h-6v-2h-3Z"/>
+  <path fill="#0d0b2e" d="M0 47h10v4h7v3h9v4h13v4h11v3h17v5h33v2h14v-3h19v-2h12v-2h10v-2h9v3h14v3h19v3h40v-2h16v-3h21v-3h9v-2h13v3h12v3h21v3h16v-3h28v-3h16v-3h12v3h11v3h17v-4h15v-3h8v-3h10v-3h9v-3h16v-4h12v-3h13v54H0Z"/>
+
+  <g opacity=".8">
+    <use href="#terrace" transform="translate(-6 53) scale(.65)"/>
+    <use href="#terrace" transform="translate(37 64) scale(.69)"/>
+    <use href="#terrace" transform="translate(85 70) scale(.65)"/>
+    <use href="#terrace" transform="translate(130 66) scale(.64)"/>
+    <use href="#terrace" transform="translate(171 70) scale(.7)"/>
+    <use href="#terrace" transform="translate(217 72) scale(.64)"/>
+    <use href="#terrace" transform="translate(260 66) scale(.7)"/>
+    <use href="#terrace" transform="translate(307 71) scale(.72)"/>
+    <use href="#terrace" transform="translate(355 67) scale(.65)"/>
+    <use href="#terrace" transform="translate(400 65) scale(.7)"/>
+    <use href="#terrace" transform="translate(446 57) scale(.64)"/>
+    <use href="#terrace" transform="translate(488 49) scale(.72)"/>
+  </g>
+  <path fill="#0a0623" d="M0 67h48v7h40v5h44v-4h40v4h47v3h72v-5h70v-2h55v-5h45v-6h51v48H0Z"/>
+  <use href="#terrace" x="-4" y="64"/><use href="#terrace" x="61" y="75"/>
+  <use href="#terrace" x="124" y="77"/><use href="#terrace" x="189" y="81"/>
+  <use href="#terrace" x="257" y="79"/><use href="#terrace" x="321" y="78"/>
+  <use href="#terrace" x="388" y="73"/><use href="#terrace" x="454" y="65"/>
+  <path class="near" fill="#fff59b" d="M27 76h2v2h-2zM38 69h1v2h-1zM99 87h1v2h-1zM148 82h2v2h-2zM160 84h1v2h-1zM176 82h1v2h-1zM211 86h2v2h-2zM249 90h1v2h-1zM306 82h2v2h-2zM342 85h1v2h-1zM375 82h2v2h-2zM389 84h2v2h-2zM461 74h2v2h-2zM487 76h2v2h-2Z"/>
+
+  <!-- Stone bell towers and a foreground of tiled roofs. -->
+  <path fill="#1c1338" d="M42 102V76h10v-4h5v-4h6v-4h10v4h8v5h9v29Z"/>
+  <path fill="#8a3c70" d="M50 75h9v-4h6v-3h7v3h6v4h9v4H50zM55 81h26v17H55Z"/>
+  <path fill="#29112e" d="M59 97V85h1v-1h4v1h1v12zM71 97V85h1v-1h4v1h1v12Z"/>
+  <path fill="#ffbc68" d="M61 86h2v8h-2zM73 86h2v8h-2zM66 72h5v4h-5Z"/>
+  <use href="#dome" x="32" y="57"/><use href="#dome" x="80" y="48"/>
+  <use href="#dome" transform="translate(409 62) scale(.8)"/>
+  <path fill="#08051a" d="M0 79h20v3h9v3h12v3h10v3h20v-3h8v-3h18v3h8v3h14v3h49v-2h19v3h12v3h48v-3h14v-3h17v-3h26v4h15v3h27v-4h37v-3h13v-3h47v-5h13v-4h6V64h4v12h9v3h15v-5h22v38H0Z"/>
+  <path fill="#522152" d="M0 80h20v3h8v3h12v3h10v3h-8v-2H29v-3H19v-3H0zM75 88h7v-3h13v3h9v3h11v2h-13v-2h-9v-3H82v2h-7zM139 95h32v-2h14v3h-14v2h-32zM262 93h18v-3h22v2h-21v3h-19zM399 86h43v2h-43zM454 81h12v-3h9v3h14v2h-35Z"/>
+  <path fill="#e43a7c" d="M0 80h17v1H0zM29 86h10v1H29zM80 85h15v1H80zM104 91h9v1h-9zM280 90h18v1h-18zM398 86h20v1h-20zM466 78h8v1h-8Z"/>
+  <path fill="#724375" d="M54 95h15v5H54zM96 95h11v5H96zM323 99h19v4h-19zM432 91h16v7h-16zM475 86h9v6h-9Z"/>
+  <path fill="#ff9c49" d="M56 96h3v4h-3zM61 96h2v4h-2zM100 96h3v4h-3zM434 93h2v4h-2zM438 93h3v4h-3zM479 87h3v4h-3Z"/>
+  <path fill="url(#scan)" opacity=".13" d="M0 0h512v112H0z"/>
+
+  <g class="scarab" transform="translate(330 30)">
+    <g class="wings">
+      <use href="#pinion"/><use href="#pinion" transform="scale(-1 1)"/>
+    </g>
+    <path fill="#050c23" stroke="#ffba3e" stroke-width="1.5" d="M-3-9h6v2h2v4h2v7H5v3H3v2h-6V7h-2V4h-2v-7h2v-4h2Z"/>
+    <path fill="#038368" d="M-5-2h4v9h-2V5h-2zM1-2h4v7H3v2H1Z"/>
+    <path fill="#08e391" d="M-4-2h3v6h-2V2h-1zM1-2h3v4H3v2H1zM-3-6h6v2h-6Z"/>
+    <path fill="#dbffd1" d="M-4-2h2v3h-2zM2-2h2v2H2zM-2-7h2v2h-2Z"/>
+    <path fill="#ffd349" d="M-1-12h2v3h-2zM-5-8h2v2h-2zM3-8h2v2H3zM-5-4H5v1H-5zM0-2h1v9H0Z"/>
+  </g>
+
+  <use href="#corner"/><use href="#corner" transform="translate(512) scale(-1 1)"/>
+  <use href="#corner" transform="translate(0 112) scale(1 -1)"/>
+  <use href="#corner" transform="translate(512 112) scale(-1)"/>
+  <path fill="none" stroke="#11d8ec" d="M18 104h52l4-4h43l5 5h57l3-3h55l5 5h28l5-5h56l3 3h56l5-5h44l4 4h51"/>
+  <path fill="#ffcc69" d="M115 98h4v4h-4zM177 103h4v4h-4zM332 103h4v4h-4zM393 98h4v4h-4Z"/>
+  <path fill="#16fff4" d="M250 105h4v4h-4zM258 105h4v4h-4Z"/>
+</svg>

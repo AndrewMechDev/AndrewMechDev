@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="480" viewBox="0 0 224 120"
+     role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Night Shift · Bearing Run</title>
+  <desc id="desc">A raccoon in amber goggles and teal coveralls rides a workshop trolley, catching brass bearings above a moonlit mountain town.</desc>
+  <style>
+    /* A bearing crosses the rail every 2.4 s. Each pair shares one 4.8 s clock. */
+    @keyframes pickup {
+      0%   { transform: translate(130px, 4px); opacity: 1 }
+      65%  { transform: translate(36px, 4px); opacity: 1 }
+      80%  { transform: translate(14px, -4px); opacity: 1 }
+      90%  { transform: translate(0, 0); opacity: 1 }
+      94%, 100% { transform: translate(-3px, 4px) scale(.25); opacity: 0 }
+    }
+    @keyframes sparks {
+      0%, 89% { transform: scale(.4); opacity: 0 }
+      92% { transform: scale(.85); opacity: 1 }
+      100% { transform: scale(1.6); opacity: 0 }
+    }
+    @keyframes roll { to { transform: translateX(-72px) } }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @keyframes bounce { 50% { transform: translateY(-1px) } }
+    @keyframes blink { 0%, 64%, 68%, 100% { opacity: 1 } 65%, 67% { opacity: 0 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .ring { animation: pickup 4.8s linear -1s infinite }
+      .flash { animation: sparks 4.8s linear -1s infinite }
+      .second { animation-delay: -3.4s }
+      .rail { animation: roll 2.4s linear infinite }
+      .hub { animation: spin 1.2s steps(12) infinite }
+      .driver { animation: bounce .8s steps(2) infinite }
+      .eyes { animation: blink 4.8s linear infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#050f34"/><stop offset=".44" stop-color="#163279"/>
+      <stop offset=".71" stop-color="#733879"/><stop offset=".88" stop-color="#e56375"/>
+    </linearGradient>
+    <radialGradient id="moonlight">
+      <stop stop-color="#428efc" stop-opacity=".7"/><stop offset="1" stop-color="#2b5eff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm">
+      <stop stop-color="#ffb921" stop-opacity=".63"/><stop offset="1" stop-color="#ff8d18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lamp" x2="0" y2="1">
+      <stop stop-color="#ffc64d" stop-opacity=".4"/><stop offset="1" stop-color="#ff9921" stop-opacity="0"/>
+    </linearGradient>
+
+    <g id="houses">
+      <path fill="#202252" d="M0 19V7h6V5h5v3h2V3h11v4h4V0h8v6h3v4h4V5h10v14Z"/>
+      <path fill="#513568" d="M0 7h9v8H0zM13 3h7v10h-7zM28 0h6v9h-6zM43 5h7v9h-7z"/>
+      <path fill="#a75268" d="M0 7h10v1H0zM13 3h11v1H13zM27 0h9v1h-9zM42 5h11v1H42z"/>
+      <path fill="#f88952" d="M1 9h2v2H1zM7 9h1v2H7zM18 5h1v2h-1zM21 9h2v2h-2zM29 6h1v1h-1zM37 9h2v2h-2zM45 8h1v2h-1zM48 11h2v1h-2z"/>
+      <path fill="#ffda83" d="M4 9h1v2H4zM14 5h2v2h-2zM25 9h1v2h-1zM30 2h2v2h-2zM34 3h1v1h-1zM47 8h2v2h-2zM51 7h1v2h-1z"/>
+    </g>
+
+    <g id="bearing">
+      <circle r="19" fill="url(#warm)"/>
+      <path fill="#462238" fill-rule="evenodd" d="M-5-11H5v2h3v2h2v3h1v8h-1v3H8v2H5v2H-5V9h-3V7h-2V4h-1v-8h1v-3h2v-2h3ZM-2-4H2v2h2v4H2v2h-4V2h-2v-4h2Z"/>
+      <path fill="#e87815" fill-rule="evenodd" d="M-4-10H4v1h2v2h2v2h2V5H8v2H6v2H4v1h-8V9h-2V7h-2V5h-2V-5h2v-2h2v-2h2ZM-3-5H3v2h2v6H3v2h-6V3h-2v-6h2Z"/>
+      <path fill="#ffca3b" d="M-9-5h2v-2h2v-2H5v2h2v2h2v2H7v-1H5v-2H-5v2h-2v7h-2ZM-6 5h2v1h8V5h2v2H4v1h-8V7h-2Z"/>
+      <path fill="#9b4115" d="M-6-4h2v-2h8v2H-4v2h-2ZM5 2h2V0h2v4H7v1H5ZM-3 8h6v1h-6Z"/>
+      <path fill="#fffbd0" d="M-5-9h5v2h-5zM-8-6h2v2h-2zM-9-2h2v3h-2zM3-8h2v2H3zM6-5h2v2H6zM6 3h2v2H6zM-2 5h4v1h-4z"/>
+    </g>
+    <g id="catch">
+      <path fill="#fff8b5" d="M-1-16h2v4h2v2H1v4h-2v-4h-2v-2h2zM8-4h2v-2h2v2h2v2h-2v2h-2v-2H8zM-8-8h2v2h-2z"/>
+      <path fill="#ffb43c" d="M-11-4h3v2h-3zM5-10h2v2H5zM6 3h4v2H6zM-5-15h1v2h-1z"/>
+    </g>
+    <g id="wheel">
+      <path fill="#080c22" d="M-4-7H4v2h2v2h1v6H6v2H4v2h-8V5h-2V3h-1v-6h1v-2h2Z"/>
+      <path fill="#414765" d="M-3-5H3v1h1v1h1v6H4v1H3v1h-6V4h-1V3h-1v-6h1v-1h1Z"/>
+      <path fill="#121630" d="M-2-3H2v1h1v4H2v1h-4V2h-1v-4h1Z"/>
+      <path class="hub" fill="#a7ccef" d="M-2-5h4v1h-4zM-2 4h4v1h-4z"/>
+      <path fill="#ffa642" d="M-1-1h2v2h-2z"/>
+    </g>
+    <pattern id="sleepers" width="24" height="14" patternUnits="userSpaceOnUse">
+      <path fill="#19223f" d="M0 0h24v14H0z"/>
+      <path fill="#090f27" d="M0 0h6v14H0zM8 0h16v2H8z"/>
+      <path fill="#485070" d="M6 0h2v14H6zM18 5h3v2h-3z"/>
+      <path fill="#96514d" d="M0 0h2v14H0zM10 4h4v2h-4z"/>
+    </pattern>
+  </defs>
+
+  <!-- Moon and snow line, beyond the open wall of the workshop. -->
+  <path fill="url(#sky)" d="M0 0h224v91H0z"/>
+  <circle cx="179" cy="22" r="27" fill="url(#moonlight)"/>
+  <path fill="#e0f7ff" d="M175 13h8v1h2v2h2v2h1v8h-1v2h-2v2h-2v1h-8v-1h-2v-2h-2v-2h-1v-8h1v-2h2v-2h2Z"/>
+  <path fill="#96baff" d="M172 18h3v-2h4v3h-2v3h-3v2h-2zM177 26h2v-2h3v1h2v3h-3v2h-4zM182 16h2v2h-2zM184 20h3v3h-3z"/>
+  <path fill="#87bafb" d="M51 9h1v1h-1zM84 7h2v1h-2zM105 20h1v1h-1zM119 9h1v1h-1zM159 19h1v1h-1zM193 7h1v1h-1zM199 28h1v2h-1zM160 7h1v1h-1z"/>
+  <path fill="#d8fcff" d="M107 9h1v2h2v1h-2v2h-1v-2h-2v-1h2zM147 16h1v1h1v1h-1v1h-1v-1h-1v-1h1zM194 18h1v1h-1zM131 25h1v1h-1z"/>
+  <path fill="#1f3578" d="M95 32h8v-2h5v-2h7v2h3v2h9v1H95zM149 36h8v-2h7v2h3v1h11v1h-29zM180 42h10v-2h5v-2h6v2h7v4h-28z"/>
+  <path fill="#132459" d="M0 44h25v5h10v3h16v8h43v-7h6v-3h8v-2h7v-2h8v-4h5v-1h4v-3h4v-2h3v-3h3v3h3v2h3v3h5v2h4v3h5v2h8v3h6v-3h7v-2h7v-2h7v-2h13v4h14v40H0Z"/>
+  <path fill="#366ac9" d="M110 50h5v-3h8v-4h6v-2h4v-2h4v-3h2v-3h3v3h3v3h3v2h4v2h5v3h5v2h-8v-2h-5v-2h-4v-2h-3v-3h-2v5h-3v3h-3v-3h-5v2h-5v2h-6v2Z"/>
+  <path fill="#86b8ff" d="M126 44h5v-3h3v-2h3v-3h2v-3h3v3h2v2h2v2h-3v-2h-3v2h-3v2h-3v2h-4v1h-4Z"/>
+  <path fill="#0a1640" d="M0 48h12v3h10v4h8v4h54v-8h12v3h10v3h6v3h8v2h8v3h17v-2h7v-3h14v-2h7v-3h8v-3h8v-3h8v-3h6v-2h21v45H0Z"/>
+  <g opacity=".7">
+    <use href="#houses" transform="translate(86 60) scale(.75)"/>
+    <use href="#houses" transform="translate(125 65) scale(.65)"/>
+    <use href="#houses" transform="translate(158 58) scale(.72)"/>
+    <use href="#houses" transform="translate(196 54) scale(.7)"/>
+  </g>
+  <use href="#houses" x="1" y="65"/><use href="#houses" x="50" y="69"/>
+  <use href="#houses" x="95" y="72"/><use href="#houses" x="147" y="70"/>
+  <use href="#houses" x="192" y="65"/>
+
+  <!-- Steel lintel, pendant lamp, and the track in the foreground. -->
+  <path fill="#0b1027" d="M0 0h224v3H0zM0 0h8v100H0zM210 0h14v101h-14zM191 3h20v14h-3v-3h-4v-3h-4V8h-4V6h-5Z"/>
+  <path fill="#44273c" d="M0 3h52v2H0zM2 6h3v76H2zM214 4h5v82h-5zM219 17h5v3h-5zM219 51h5v3h-5z"/>
+  <path fill="#195785" d="M208 18h2v65h-2zM191 3h5v2h-5zM205 13h3v2h-3z"/>
+  <path fill="#100f25" d="M22 0h3v15h-3zM11 22v-3h3v-3h4v-3h11v3h4v3h3v3h2v4H9v-4Z"/>
+  <path fill="#854141" d="M12 22v-2h4v-3h4v-2h7v1h-4v3h-3v3z"/>
+  <path fill="#f38b33" d="M10 23h27v2H10zM14 25h19v2H14z"/>
+  <path fill="#ffec91" d="M18 24h11v3H18z"/>
+  <path fill="url(#lamp)" d="M11 25h25l26 67H-15Z"/>
+  <circle cx="23" cy="27" r="24" fill="url(#warm)"/>
+  <path fill="#fffbd0" d="M19 24h9v2h-9z"/>
+  <path fill="#16172e" d="M0 83h224v37H0z"/>
+  <path fill="#735063" d="M0 83h224v2H0zM0 89h32v2H0zM113 88h29v2h-29zM159 90h51v2h-51z"/>
+  <path fill="#31406a" d="M0 85h224v3H0zM0 95h224v2H0z"/>
+  <path fill="#f49a57" d="M0 83h28v1H0zM112 83h12v1h-12zM192 83h18v1h-18z"/>
+  <path fill="#070c20" d="M0 100h224v20H0z"/>
+  <path class="rail" fill="url(#sleepers)" d="M0 105h296v11H0z"/>
+  <path fill="#748db9" d="M0 102h224v2H0zM0 116h224v1H0z"/>
+  <path fill="#ffd48b" d="M0 102h32v1H0zM41 102h71v1H41zM142 102h46v1h-46z"/>
+
+  <g class="driver">
+    <!-- The silver rings on the tail are backlit by the work lamp. -->
+    <path fill="#100e21" d="M54 70h-8v-6h-3v-7h-4v-4h-4v-3H20v2h-5v3h-3v5h-2v12h2v5h3v4h6v-8h3v-4h4v6h3v5h4v4h8v3h17Z"/>
+    <path fill="#55475e" d="M55 73H44v-8h-3v-7h-4v-4h-4v-2H21v2h-5v3h-2v4h-2v10h2v4h3v-8h4v-3h8v3h2v7h3v5h4v3h7v3h11Z"/>
+    <path fill="#a78785" d="M15 57h3v-3h5v-2h10v2h4v4h-7v-2H20v3h-5zM33 71h5v-3h5v6h5v7h-8v-3h-5v-3h-2Z"/>
+    <path fill="#221e36" d="M12 63h8v2h3v3h-3v5h-2v5h-2v-3h-2v-4h-2zM26 53h6v3h4v3h2v5h-3v3h-4v-4h-3v-3h-2zM42 64h3v7h-6v3h-5v-6h4v-3h4Z"/>
+    <path fill="#ffc277" d="M12 60h2v-4h3v-2h4v-2h11v1H22v2h-4v2h-3v4h-3Z"/>
+
+    <!-- Overalls, leather straps, and a hand on the throttle. -->
+    <path fill="#080e24" d="M46 87v-6h2V70h4v-7h6v-4h23v4h5v5h4v10h4v10Z"/>
+    <path fill="#094960" d="M48 85v-4h2V70h4v-6h5v-3h21v4h4v5h3v9h4v7Z"/>
+    <path fill="#128794" d="M50 78v-7h4v-5h7v3h4v9h-3v4h-9v-4zM66 63h11v3h6v4h-4v5h-7v-6h-6Z"/>
+    <path fill="#49cfca" d="M50 73v-4h3v-4h6v2h-4v4h-3v2zM72 69h4v2h-4z"/>
+    <path fill="#55303a" d="M56 62h5v3h3v8h2v13h-5V74h-2v-8h-3zM79 66h5v5h-2v8h-4v-9h1Z"/>
+    <path fill="#ee8229" d="M57 63h3v3h2v6h-2v-5h-3zM80 67h2v5h-2zM77 78h3v7h-3z"/>
+    <path fill="#bcc6d2" fill-rule="evenodd" d="M59 70h8v7h-8zM61 72h4v3h-4Z"/>
+    <path fill="#080e24" d="M64 85v-7h3v-3h12v4h-2v7zM79 86v-7h3v-5h2v-4h5v6h-3v5h-3v5Z"/>
+    <path fill="#443347" d="M66 84v-5h3v-2h8v3h-3v4Z"/>
+    <path fill="#93707a" d="M68 80v-3h3v3zM72 77h3v3h-3z"/>
+    <path fill="#ff9b37" d="M84 71h4v4h-4z"/>
+
+    <!-- Ears and cheek tufts form a broad silhouette around the mask. -->
+    <path fill="#090c21" d="M42 38V27h-2V14h2v-2h6v2h6v3h5v3h4v2h11v-2h6v-3h4v-3h4v-3h4V9h5v3h2v5h2v16h-2v6h3v4h4v3h-3v5h4v3h-5v4h-5v4h-5v3h-7v3H70v-2h-8v-2h-7v-3h-7v-3h-6v-3h-5v-3h3v-3h-5v-3h4v-4h-3v-3h6Z"/>
+    <path fill="#655768" d="M44 39V27h-2V15h6v2h5v2h5v3h4v2h14v-2h5v-3h5v-3h4v-3h4v-2h2v5h2v17h-2v7h4v5h3v1h-3v5h4v2h-5v4h-5v3h-6v3H72v2H62v-3h-7v-3h-6v-3h-6v-3h-3v-1h4v-4h-5v-1h3v-4h-2v-2Z"/>
+    <path fill="#e9b592" d="M43 16h5v2h5v2h4v3h3v4h-4v4h-4v5h-5v-9h-2v-6h-2zM85 20h3v-3h4v-3h3v4h2v14h-3v-4h-4v-4h-5Z"/>
+    <path fill="#332339" d="M46 20h3v2h5v3h3v3h-4v4h-4v-6h-2zM89 21h2v-3h3v9h-3v-3h-2Z"/>
+    <path fill="#b09590" d="M40 44h6v-4h6v-3h11v2h-4v4h-6v6h-7v2h-3v-3h2v-2h-5zM92 34h5v6h3v7h-3v4h-4v-8h-5v-5h4Z"/>
+    <path fill="#f4cca8" d="M48 44h4v-4h8v-2h8v2h4v3h3v4h-6v-2H57v2h-9zM82 44h3v-3h3v-2h8v3h3v3h-7v2H82Z"/>
+    <path fill="#282134" d="M42 49h8v-3h6v-3h10v1h5v2h4v3h5v-3h4v-3h10v2h4v3h5v3h-4v3h-4v4H85v1H70v2h-8v-2h-7v-3h-7v-3h-6z"/>
+    <path fill="#121227" d="M52 49h7v-3h8v1h6v2h3v7H64v-2h-5v-3h-7zM83 47h3v-2h10v2h3v4h-4v4H83z"/>
+    <g class="eyes">
+      <path fill="#ffedd2" d="M60 48h7v1h5v2h2v4h-8v-1h-3v-2h-3zM85 50h2v-2h6v5h-3v2h-5z"/>
+      <path fill="#af4e17" d="M67 49h5v1h2v5h-5v-1h-2zM88 48h4v6h-4z"/>
+      <path fill="#090c1b" d="M69 49h4v2h1v3h-4v-1h-1zM89 48h3v5h-3z"/>
+      <path fill="#fffdf0" d="M69 49h2v2h-2zM89 48h2v2h-2z"/>
+    </g>
+    <path fill="#ce9582" d="M47 55h8v2h8v2h8v-2h8v-3h5v2h8v1h6v2h-4v3h-5v3h-6v2H71v-2h-7v-2h-6v-2h-6v-3h-5Z"/>
+    <path fill="#ffe2b5" d="M56 58h5v1h6v1h6v-3h5v-2h7v1h6v2h5v1h-5v3h-4v2H73v-1h-6v-1h-6v-2h-5Z"/>
+    <path fill="#171327" d="M79 57h9v3h-2v1h-4v-1h-3zM72 59h3v2h3v1h6v-1h1v2h-8v-1h-3v-1h-2Z"/>
+    <path fill="#c2b7bb" d="M80 57h4v1h-4Z"/>
+    <path fill="#22e5f0" d="M40 13h2v13h2v9h-2v-7h-2zM35 45h5v-3h3v2h-2v3h-6zM37 52h5v2h-5zM44 56h5v2h-5zM96 11h2v5h2v11h-2V17h-2Z"/>
+    <path fill="#ffda93" d="M42 13h6v2h-6zM47 15h5v2h-5zM87 14h3v-2h4v2h-3v2h-4Z"/>
+
+    <!-- Copper rims, leather headband and reflected lamp filaments. -->
+    <path fill="#140e22" d="M42 31h11v-4h4v-3h13v2h4v3h5v-5h4v-3h11v2h4v4h2v7h-3v3H83v-2h-4v-2h-5v4h-4v3H56v-2h-5v-2h-9Z"/>
+    <path fill="#90422e" d="M43 32h9v3h-9zM73 29h7v3h-7zM55 29h3v-3h12v2h2v7h-3v3H57v-2h-2zM81 26h3v-3h10v2h2v3h2v5h-3v2H84v-2h-3Z"/>
+    <path fill="#ff9c17" d="M57 30h3v-2h9v2h1v4h-3v2H58zM83 28h2v-3h9v3h2v4h-3v1h-9z"/>
+    <path fill="#ab3e06" d="M57 30h3v-2h9v2h-6v1h-3v2h-3zM83 28h2v-3h9v2h-6v2h-5z"/>
+    <path fill="#fff391" d="M61 35h2v-3h2v-3h3v2h-2v3h-2v2h-3zM87 32h2v-3h2v-3h2v4h-2v3h-4Z"/>
+    <path fill="#edc5a1" d="M55 28h2v-3h12v1H58v2h-2v5h-1zM81 24h3v-2h10v1h-9v2h-3v4h-1zM48 30h4v1h-3v5h-1Z"/>
+    <path fill="#8c8ea2" d="M57 38h11v1H57zM85 35h10v1H85zM74 28h4v1h-4z"/>
+
+    <!-- Turned-up cuff and open glove. -->
+    <path fill="#0b1022" d="M85 87v-9h3v-6h5v-4h5v4h5v3h7v-2h6v7h-4v3h-7v2h-6v3Z"/>
+    <path fill="#0b7683" d="M87 85v-5h3v-6h4v-3h2v3h4v9h-3v3z"/>
+    <path fill="#1ec3bc" d="M89 79v-4h3v-3h3v2h-2v3h-2v2z"/>
+    <path fill="#49354a" d="M99 81v-4h-2v-5h3v4h4v2h6v-2h4v3h-4v2h-5v2h-4z"/>
+    <path fill="#f9ae55" d="M97 71h3v2h-3zM102 76h9v-2h4v2h-3v2h-10zM94 79h2v5h-2z"/>
+  </g>
+
+  <!-- Low-slung trolley and a pair of sprung axles. -->
+  <path fill="#090e20" d="M30 85h86v4h4v6h-6v4H36v-3h-5v-5h-3v-5h2Z"/>
+  <path fill="#285272" d="M31 87h83v3h3v3h-6v3H36v-4h-5Z"/>
+  <path fill="#547890" d="M33 89h76v1H33zM36 92h2v3h-2zM62 93h25v2H62z"/>
+  <path fill="#e96920" d="M32 87h80v2H32zM65 91h5v2h-2v2h-5v-2h2zM75 91h5v2h-2v2h-5v-2h2zM85 91h5v2h-2v2h-5v-2h2Z"/>
+  <path fill="#ffdf83" d="M34 87h26v1H34zM93 87h20v1H93zM111 90h6v3h-6z"/>
+  <use href="#wheel" x="48" y="95"/><use href="#wheel" x="100" y="95"/>
+
+  <g transform="translate(109 68)">
+    <g class="ring" transform="translate(91 4)"><use href="#bearing"/></g>
+    <g class="ring second" transform="translate(27 -1)"><use href="#bearing"/></g>
+    <use href="#catch" opacity="0" class="flash"/>
+    <use href="#catch" opacity="0" class="flash second"/>
+  </g>
+</svg>
