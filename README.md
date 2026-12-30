@@ -1,218 +1,153 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=0:00FFFF,100:FF00FF" alt="Header" />
-</div>
-
-<div align="center">
-  <img src="./assets/header-asus.gif" width="100%" alt="Cyberpunk Asus Header">
-</div>
-
-<br>
+<img src="./assets/guardian/winged-guardian.png" width="100%" alt="AndrewMechDev — a winged raccoon in gilded armor watches over a neon city in the Andes.">
 
 <h1 align="center">
-  <img src="./assets/logo-github.gif" width="45" align="absmiddle" alt="Animated Icon"> 
-  Hi there, I'm Andrew Alca 
-  <img src="./assets/logo-github.gif" width="45" align="absmiddle" alt="Animated Icon">
+  <img src="./assets/logo-github.gif" width="34" align="middle" alt="">
+  Andrew Alca
+  <img src="./assets/logo-github.gif" width="34" align="middle" alt="">
 </h1>
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=25&duration=3000&pause=1000&color=18FFE8&center=true&vCenter=true&width=700&lines=%E2%9A%99%EF%B8%8F+From+Mechanical+to+Software+Engineering+%F0%9F%92%BB;%F0%9F%9A%80+Backend+Developer+in+Progress+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;%F0%9F%A4%96+Exploring+AI+%26+ML+%F0%9F%A4%96;%F0%9F%9A%80+Future+Full+Stack+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Audio Wave Divider" />
-</div>
-
 <p align="center">
-  <img src="https://img.shields.io/github/license/AndrewMechDev/AndrewMechDev?style=for-the-badge&color=00FFFF&labelColor=0d1117" alt="MIT License"/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=25&amp;duration=3000&amp;pause=1000&amp;color=18FFE8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=%E2%9A%99%EF%B8%8F+From+Mechanical+to+Software+Engineering+%F0%9F%92%BB;%F0%9F%9A%80+Backend+Developer+in+Progress+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;%F0%9F%A4%96+Exploring+AI+%26+ML+%F0%9F%A4%96;%F0%9F%9A%80+Future+Full+Stack+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB" alt="From mechanical engineering to software development. Learning backend development, exploring AI and machine learning, and working toward full-stack development.">
+  </a>
 </p>
 
-<div align="center">
-  <h3>
-    <img src="./assets/devit.gif" width="30" align="absmiddle" alt="Dev GIF"> 
-    Let's Connect
-  </h3>
-  
-  <table width="100%">
-    <tr>
-      <th width="50%"><div align="center">💼 Professional Links</div></th>
-      <th width="50%"><div align="center">👾 Community & Social</div></th>
-    </tr>
-    <tr>
-      <td align="center">
-        <nobr>
-          <a href="#" target="_blank">
-            <img src="./assets/carrera-profesional.png" width="45" height="40" alt="Portfolio Website" />
-          </a>
-          &nbsp;&nbsp;&nbsp;
-          <a href="https://www.linkedin.com/in/andrew-alca/" target="_blank">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="45" height="40" alt="LinkedIn" />
-          </a>
-          &nbsp;&nbsp;&nbsp;
-          <a href="mailto:andrewmechdev@gmail.com" target="_blank">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="45" height="40" alt="Email" />
-          </a>
-        </nobr>
-      </td>
-      <td align="center">
-        <nobr>
-          <a href="#" target="_blank">
-            <img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="40" alt="Discord" />
-          </a>
-          &nbsp;&nbsp;&nbsp;
-          <a href="#" target="_blank">
-            <img src="https://cdn.simpleicons.org/youtube/FF0000" width="45" height="40" alt="YouTube" />
-          </a>
-          &nbsp;&nbsp;&nbsp;
-          <a href="#" target="_blank">
-            <img src="https://cdn.simpleicons.org/x/white" width="45" height="40" alt="X (Twitter)" />
-          </a>
-        </nobr>
-      </td>
-    </tr>
-  </table>
-</div>
+<img align="right" width="32%" src="./assets/CC0%20Studios.gif" alt="A developer in headphones typing at a late-night workstation.">
 
-<br>
+Mechanical engineering taught me to trace how a load travels through a machine. Now I trace requests from an API to a database, looking for the places where things can break.
 
-<div>
-  <img align="right" width="300" src="./assets/CC0 Studios.gif" alt="Cyberpunk Working GIF" />
-  
-  <p>
-    Transitioning the analytical mindset of Mechanical Engineering into building reliable and efficient backend systems.
-    Currently strengthening my skills in <b>Backend Development</b>, while exploring the fundamentals of 
-    <b>AI & Machine Learning</b> and getting started with <b>cloud technologies</b> to grow into a well-rounded 
-    Full-Stack Developer.
-  </p>
+<img src="./assets/carrera-profesional.png" width="20" align="middle" alt=""> I’m a **Software Developer Intern at Tecsup**. I previously worked at **Oracle Perú SAC**.
 
-  <ul>
-    <li>🏢 <b>Experience:</b> Software Developer Intern at <b>Tecsup</b> | Previously at <b>Oracle Perú SAC</b>.</li>
-    <li>💻 <b>Current Focus:</b> Backend Development (Java, Spring, Python).</li>
-    <li>🧠 <b>Learning Path:</b> Fundamentals of AI & Machine Learning, cloud basics, and containerization with <b>Docker</b> (Kubernetes upcoming).</li>
-    <li>🚀 <b>Goal:</b> Contribute to impactful projects where clean code, solid logic, and engineering principles drive scalable solutions.</li>
-  </ul>
-</div>
+- **Backend:** I’m building my skills in Java, Spring and Python.
+- **Learning:** I’m getting hands-on with Docker and cloud fundamentals while exploring AI and machine learning. Kubernetes is next.
 
 <br clear="both">
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/andrew-alca/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="25" align="middle" alt=""> LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:andrewmechdev@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="25" align="middle" alt=""> andrewmechdev@gmail.com</a>
+</p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Audio Wave Divider" />
-</div>
-<h3 align="center">
-  <img src="./assets/computer.gif" width="40" align="absmiddle" alt="Computer GIF"> 
-  Tech Stack & Tools
-  <img src="./assets/cloud3.gif" width="40" align="absmiddle" alt="Computer GIF">
-</h3>
+<img src="./assets/guardian/iris.svg" width="100%" alt="">
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" rowspan="3" width="25%">
-        <img src="./assets/3dgithub.gif" width="180" alt="3D GitHub GIF">
-        <br><br><br><img src="./assets/github.gif" width="180" alt="Daft Punk GitHub GIF">
-      </td>
-      <td align="center" width="37%">
-        <b><img src="./assets/angulares.gif" width="25" align="absmiddle" alt="Angles GIF"> Programming Languages <img src="./assets/angulares.gif" width="25" align="absmiddle" alt="Angles GIF"></b><br><br> 
-        <img src="https://skillicons.dev/icons?i=java,python,go,php,kotlin,js,bash,html,css&perline=5" alt="Languages" />
-      </td>
-      <td align="center" width="37%">
-        <b><img src="./assets/api2.gif" width="25" align="absmiddle" alt="Frameworks GIF"> Frameworks & Libraries <img src="./assets/React.gif" width="25" align="absmiddle" alt="Frameworks GIF"></b><br><br>
-        <img src="https://skillicons.dev/icons?i=spring,django,fastapi,laravel,react,nextjs,tailwind,flutter&perline=4" alt="Frameworks" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="37%">
-        <b><img src="./assets/data2.gif" width="25" align="absmiddle" alt="Database GIF"> Databases <img src="./assets/db.gif" width="25" align="absmiddle" alt="Database GIF"></b><br><br>
-        <img src="https://skillicons.dev/icons?i=postgres,mysql,mongo,sqlite&perline=5" alt="Databases" />
-      </td>
-      <td align="center" width="37%">
-        <b><img src="./assets/cloud2.gif" width="25" align="absmiddle" alt="Cloud GIF"> Cloud & DevOps <img src="./assets/cloud4.gif" width="25" align="absmiddle" alt="Cloud GIF"></b><br><br>
-        <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,firebase,githubactions&perline=4" alt="Cloud and DevOps" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" colspan="2">
-        <b><img src="./assets/tools.gif" width="25" align="absmiddle" alt="Tools GIF"> Tools & Workflow <img src="./assets/github-fork.gif" width="25" align="absmiddle" alt="Tools GIF"></b><br><br>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,notion&perline=8" alt="Tools" />
-        <br>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" height="48" alt="Insomnia" style="margin-top: 5px;"/>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="48" alt="Trello" style="margin-top: 5px;"/>
-      </td>
-    </tr>
-  </table>
-</div>
+<h2 align="center">
+  <img src="./assets/computer.gif" width="32" align="middle" alt="">
+  Tech Stack &amp; Tools
+  <img src="./assets/cloud3.gif" width="32" align="middle" alt="">
+</h2>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Audio Wave Divider" />
-</div>
+<p align="center">
+  <img src="./assets/angulares.gif" width="22" align="middle" alt="">
+  <strong>Languages &amp; markup</strong><br>
+  <img src="https://skillicons.dev/icons?i=java,python,go,php,kotlin,js,bash,html,css&amp;perline=9" width="450" alt="Java, Python, Go, PHP, Kotlin, JavaScript, Bash, HTML and CSS">
+</p>
 
-<h3 align="center">
-  <img src="./assets/stats.gif" width="30" align="absmiddle" alt="Stats GIF"> 
-  GitHub Analytics 
-  <img src="./assets/github2.gif" width="30" align="absmiddle" alt="GitHub GIF">
-</h3>
+<p align="center">
+  <img src="./assets/api2.gif" width="22" align="middle" alt="">
+  <strong>Frameworks &amp; libraries</strong><br>
+  <img src="https://skillicons.dev/icons?i=spring,django,fastapi,laravel,react,nextjs,tailwind,flutter&amp;perline=8" width="400" alt="Spring, Django, FastAPI, Laravel, React, Next.js, Tailwind CSS and Flutter">
+</p>
 
-<div align="center">
-  <img src="./assets/left-wing.webp" width="160" align="absmiddle" alt="Left Wing">
-  <img src="https://github-readme-streak-stats-hazel-psi.vercel.app/?user=AndrewMechDev&theme=dark&background=0d1117&hide_border=true&ring=00FFFF&fire=FF00FF" align="absmiddle" alt="GitHub Streak" />
-  <img src="./assets/right-wing.webp" width="160" align="absmiddle" alt="Right Wing">
-  <br><br>
-  <table>
-    <tr>
-      <td align="center" width="55%">
-        <img src="https://github-readme-stats-lemon-gamma-50.vercel.app/api?username=AndrewMechDev&show_icons=true&hide_border=true&title_color=00FFFF&icon_color=FF00FF&text_color=c9d1d9&bg_color=0d1117&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-      </td>
-      <td align="center" width="60%">
-        <img src="https://github-readme-stats-lemon-gamma-50.vercel.app/api/top-langs/?username=AndrewMechDev&layout=compact&hide_border=true&title_color=00FFFF&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
+<p align="center">
+  <img src="./assets/db.gif" width="22" align="middle" alt="">
+  <strong>Databases</strong><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongo,sqlite&amp;perline=4" width="200" alt="PostgreSQL, MySQL, MongoDB and SQLite">
+</p>
+
+<p align="center">
+  <img src="./assets/cloud2.gif" width="22" align="middle" alt="">
+  <strong>Cloud &amp; DevOps</strong><br>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,firebase,githubactions&amp;perline=6" width="300" alt="AWS, Azure, Docker, Kubernetes, Firebase and GitHub Actions">
+</p>
+
+<p align="center">
+  <img src="./assets/github-fork.gif" width="22" align="middle" alt="">
+  <strong>Tools &amp; workflow</strong><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,notion&amp;perline=6" width="300" align="middle" alt="Git, GitHub, VS Code, Postman, Figma and Notion">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" width="44" align="middle" alt="Insomnia">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" width="44" align="middle" alt="Trello">
+</p>
+
+<h2 align="center">
+  <img src="./assets/stats.gif" width="32" align="middle" alt="">
+  GitHub Analytics
+  <img src="./assets/github2.gif" width="32" align="middle" alt="">
+</h2>
+
+<p align="center">
+  <img src="./assets/left-wing.webp" width="15%" align="middle" alt="">
+  <img src="https://github-readme-streak-stats-hazel-psi.vercel.app/?user=AndrewMechDev&amp;theme=dark&amp;background=0C0822&amp;hide_border=true&amp;ring=FFCB60&amp;fire=FF3399" width="65%" align="middle" alt="AndrewMechDev’s current and longest contribution streaks">
+  <img src="./assets/right-wing.webp" width="15%" align="middle" alt="">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats-lemon-gamma-50.vercel.app/api?username=AndrewMechDev&amp;show_icons=true&amp;hide_border=true&amp;title_color=24F3FC&amp;icon_color=FF3399&amp;text_color=ECDAF8&amp;bg_color=0C0822&amp;include_all_commits=true&amp;count_private=true" width="455" align="middle" alt="AndrewMechDev’s GitHub statistics">
+  <img src="https://github-readme-stats-lemon-gamma-50.vercel.app/api/top-langs/?username=AndrewMechDev&amp;layout=compact&amp;hide_border=true&amp;title_color=24F3FC&amp;text_color=ECDAF8&amp;bg_color=0C0822" width="326" align="middle" alt="Most-used languages in AndrewMechDev’s repositories">
+</p>
+
+<img src="https://github-readme-activity-graph-pied-zeta.vercel.app/graph?username=AndrewMechDev&amp;bg_color=0C0822&amp;color=ECDAF8&amp;line=24F3FC&amp;point=FF3399&amp;hide_border=true" width="100%" alt="AndrewMechDev’s GitHub contributions over time">
+
+<h2 align="center">
+  <img src="./assets/github.gif" width="40" align="middle" alt="">
+  Contribution Arcade
+</h2>
+
+<p align="center">
+  <img src="./assets/guardian/observatory.svg" width="100%" alt="The Watcher — an emerald scarab follows the peaks in this repository’s commit history.">
   <br>
-  <img src="https://github-readme-activity-graph-pied-zeta.vercel.app/graph?username=AndrewMechDev&bg_color=0d1117&color=c9d1d9&line=00FFFF&point=FF00FF&hide_border=true" alt="Activity Graph" />
-</div>
+  <sub>Snapshot of this repository’s commits · <a href="./tools/observatory.md">Read the constellation or refresh it</a></sub>
+</p>
 
-<br>
-
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndrewMechDev/AndrewMechDev/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AndrewMechDev/AndrewMechDev/output/pacman-contribution-graph.svg">
-    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/AndrewMechDev/AndrewMechDev/output/pacman-contribution-graph-dark.svg">
+    <img width="100%" alt="Pac-Man navigates AndrewMechDev’s GitHub contribution graph." src="https://raw.githubusercontent.com/AndrewMechDev/AndrewMechDev/output/pacman-contribution-graph-dark.svg">
   </picture>
-</div>
+</p>
 
-<div align="center">
-  <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/AndrewMechDev/AndrewMechDev/output/snake.svg">
-</div>
+<p align="center">
+  <img width="100%" alt="A snake collects cells on AndrewMechDev’s GitHub contribution grid." src="https://raw.githubusercontent.com/AndrewMechDev/AndrewMechDev/output/snake.svg">
+</p>
 
-<br>
+<h2 align="center">Night Shift</h2>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Audio Wave Divider" />
-</div>
+<p align="center">
+  <img src="./assets/night-shift.png" width="100%" alt="Back in the workshop, the raccoon measures a bearing while a firefly lights the bench.">
+</p>
 
-<br>
+<p align="center">
+  <img src="./assets/bearing-run.svg" width="49%" alt="Bearing Run — the mechanic catches brass bearings from a moving workshop trolley.">
+  <img src="./assets/firefly-relay.svg" width="49%" alt="Firefly Relay — a courier delivers a request to a rooftop server and lights ripple across the hillside.">
+</p>
 
-<div align="center">
-  <img src="./assets/footer-relaxed.gif" width="100%" alt="Cyberpunk Relaxed Footer">
-</div>
+<details>
+  <summary>Animation archive · Neon nights</summary>
+  <p align="center">
+    <img src="./assets/header-asus.gif" width="49%" align="middle" alt="A rooftop overlooking neon signs in a rainy city.">
+    <img src="./assets/footer-relaxed.gif" width="49%" align="middle" alt="A rainy street in violet and blue beneath a neon hotel sign.">
+  </p>
+  <p align="center">
+    <a href="./assets/3dgithub.gif">3D GitHub animation · 9.5 MB</a>
+  </p>
+</details>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=0:FF00FF,100:00FFFF" alt="Footer" />
-</div>
+<p align="center">
+  <img src="./assets/guardian/vespers.svg" width="100%" alt="An emerald scarab crosses a golden eclipse above an Andean volcano and a city of twinkling lights.">
+</p>
 
-<br>
-<h3 align="center">🙏 Acknowledgments & Credits</h3>
-<div align="center">
+<p align="center">
   <sub>
-    Profile assets & analytics powered by open-source logic from:
-    <br>
-    <a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a> •
-    <a href="https://github.com/DenverCoder1/github-readme-streak-stats">Streak Stats</a> •
-    <a href="https://github.com/ashutosh00710/github-readme-activity-graph">Activity Graph</a> •
-    <a href="https://github.com/Platane/snk">Snk</a> •
+    <a href="https://github.com/anuraghazra/github-readme-stats">GitHub Readme Stats</a> ·
+    <a href="https://github.com/DenverCoder1/github-readme-streak-stats">Streak Stats</a> ·
+    <a href="https://github.com/ashutosh00710/github-readme-activity-graph">Activity Graph</a> ·
+    <a href="https://github.com/Platane/snk">Snk</a> ·
     <a href="https://github.com/abozanona/pacman-contribution-graph">Pacman Graph</a>
+    <br>
+    <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> ·
+    <a href="https://github.com/devicons/devicon">Devicon</a> ·
+    <a href="https://git.io/typing-svg">Typing SVG</a> ·
+    <a href="./LICENSE">MIT License</a>
   </sub>
-</div>
+</p>
