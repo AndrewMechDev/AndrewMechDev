@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 168" width="1392" height="504"
+     role="img" aria-labelledby="title desc">
+  <title id="title">The Watcher · $scope · $start to $end</title>
+  <desc id="desc">$caption</desc>
+  <style>
+    text { font-family: 'Courier New', monospace; font-size: 13px; font-weight: bold; text-anchor: middle }
+    .value { font-size: ${number_size}px; font-weight: bold; fill: #fff2d3 }
+    .label { fill: #75f5ff }
+    @keyframes blink { 0%, 43%, 48%, 100% { transform: scaleY(1) } 45%, 46% { transform: scaleY(.1) } }
+    @keyframes flutter { 50% { transform: scaleY(.57) } }
+    @keyframes fade { 0%, 97%, 100% { opacity: 0 } 4%, 87% { opacity: 1 } }
+    @keyframes breathe { 50% { opacity: .5 } }
+$motion
+    @media (prefers-reduced-motion: no-preference) {
+      .eye { animation: blink 7s ease-in infinite }
+      .wings { animation: flutter .52s steps(4) infinite }
+      .halo { animation: breathe 4s ease-in-out infinite }
+      $animation
+    }
+  </style>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#09071e"/><stop offset=".62" stop-color="#171035"/>
+      <stop offset="1" stop-color="#080522"/>
+    </linearGradient>
+    <linearGradient id="brass" x2="0" y2="1">
+      <stop stop-color="#fff2a5"/><stop offset=".37" stop-color="#ffac3d"/>
+      <stop offset=".62" stop-color="#c64826"/><stop offset="1" stop-color="#ffcf6d"/>
+    </linearGradient>
+    <radialGradient id="fire">
+      <stop stop-color="#fff18b"/><stop offset=".4" stop-color="#ff9117"/>
+      <stop offset=".78" stop-color="#f42408"/><stop offset="1" stop-color="#740421"/>
+    </radialGradient>
+    <radialGradient id="flare">
+      <stop stop-color="#13ffda" stop-opacity=".8"/><stop offset="1" stop-color="#11ddff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="raster" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#9b7aea" opacity=".09" d="M0 0h4v1H0Z"/>
+    </pattern>
+    <g id="gem">
+      <path fill="#101032" stroke="#24f4ff" d="M0-5 5 0 0 5-5 0Z"/>
+      <path fill="#c2fcff" d="M-1-2h2v4h-2zM-2-1h4v2h-4Z"/>
+    </g>
+    <g id="peak">
+      <circle r="11" fill="#ff2484" opacity=".19"/>
+      <path fill="#b33231" stroke="#ffcf65" stroke-width="1.5" d="M0-7 2-2 7 0 2 2 0 7-2 2-7 0-2-2Z"/>
+      <path fill="#fff6b6" d="M-1-3h2v6h-2zM-3-1h6v2h-6Z"/>
+    </g>
+    <g id="scarab" shape-rendering="crispEdges">
+      <circle r="15" fill="url(#flare)"/>
+      <g class="wings">
+        <path fill="url(#brass)" d="M-3-2-7-6H-14L-12-2-8 1H-3ZM3-2 7-6H14L12-2 8 1H3Z"/>
+        <path fill="#fff19b" d="M-12-5h5v1h-5zM7-5h5v1H7Z"/>
+        <path fill="#fa4289" d="M-9 1h5v3h-3zM9 1H4v3h3Z"/>
+      </g>
+      <path fill="#054946" stroke="#ffce55" d="M-2-6h4v2h2v7H2v2h-4V3h-2v-7h2Z"/>
+      <path fill="#1effa5" d="M-3-2h2v5h-2zM1-2h2v5H1Z"/>
+      <path fill="#feffcc" d="M-2-5h4v2h-4zM-3-2h1v2h-1Z"/>
+    </g>
+
+    <!-- One raven wing and one pauldron, mirrored around the guardian. -->
+    <g id="wing" shape-rendering="crispEdges">
+      <path fill="#080418" stroke="#8f42a6" d="M16 22V-3l12-19 17-6 13 8-8 1 9 9-7-1 8 12-7-3 6 15-7-4 4 16-7-5 1 15-8-7-1 12-13-13Z"/>
+      <path fill="#36204a" d="M26-7 35-22 44-25 54-21 44-20 36-15 32-6ZM32-2 44-17 54-13 45-11 35 4ZM37 6 47-9 56-1 49-3 41 12ZM42 15 49 0 56 10 50 6 46 18ZM44 20 50 11 54 22 49 17 47 23Z"/>
+      <path fill="#621d62" d="M22 11 41-12 31 8 44-4 36 14 45 7 41 22 33 29Z"/>
+      <path fill="#ff208d" d="M31-19 43-26 52-22 44-23ZM38 1 46-10 56-3 47-7ZM45 15 51 4 53 9 50 8ZM40 23 43 15 45 24Z"/>
+      <path fill="#3cecfe" d="M31-23 45-29 57-21 45-26ZM42-17 50-20 58-11 49-17ZM50-10 54-8 59 0ZM53 0 57 6 58 12Z"/>
+      <path fill="#120a25" stroke="#e98b36" d="M9 19h16l9 5 5 11-7 7H15Z"/>
+      <path fill="url(#brass)" d="M12 21h12l8 4 4 8-7-6-10-1ZM17 33l9 4h8l-3 3h-9Z"/>
+      <path fill="#a54148" d="M20 28h7l6 6-6-2h-5Z"/>
+    </g>
+  </defs>
+
+  <path fill="url(#night)" d="M0 0h464v168H0z"/>
+  <path fill="url(#raster)" d="M0 0h464v168H0z"/>
+  <g fill="none">
+    <path stroke="#50245e" d="M4 4H460V164H4ZM130 11V157M136 32H451M136 86H451"/>
+    <path stroke="#98325d" d="M235 40v32M342 40v32"/>
+    <path stroke="#402658" stroke-dasharray="2 4" d="M142 105H448M142 126H448M142 147H448"/>
+    <path stroke="#ff258b" stroke-width="2" d="M4 33V4h29M431 4h29v29M4 135v29h29M431 164h29v-29"/>
+    <path stroke="#13e7ff" d="M8 24V8h16M440 8h16v16M8 144v16h16M440 160h16v-16M132 10h4l5-5h129"/>
+  </g>
+  <path fill="#ffbe53" d="M12 12h3v3h-3zM449 12h3v3h-3zM12 153h3v3h-3zM449 153h3v3h-3zM128 82h4v4h-4Z"/>
+
+  <text x="67" y="24" fill="#ffc568">THE WATCHER</text>
+  <text x="187" y="24" fill="#e8d9ff">$scope</text>
+  <text x="378" y="24" fill="#fed078">$end</text>
+  <path fill="#a03578" d="M241 19h74v1h-74zM271 17h15v5h-15Z"/>
+  <path fill="#ffc568" d="M277 17h4v5h-4Z"/>
+  <text class="value" x="185" y="61">$total</text>
+  <text class="value" x="289" y="61">$active</text>
+  <text class="value" x="397" y="61">$high</text>
+  <text class="label" x="185" y="78">$unit</text>
+  <text class="label" x="289" y="78">ACTIVE DAYS</text>
+  <text class="label" x="397" y="78">$peak_label</text>
+  <g>
+$chart
+  </g>
+
+  <g transform="translate(67 90)">
+    <g class="halo" stroke="#d36244" fill="none">
+      <circle r="47" stroke-dasharray="1 3"/>
+      <circle r="43" stroke-width="2" stroke-dasharray="10 2"/>
+      <circle r="38" stroke="#ffb747"/>
+      <path d="M-38 0 0-38 38 0 0 38ZM0-51 6-42H-6Z"/>
+    </g>
+    <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+    <g shape-rendering="crispEdges">
+      <!-- Layered breastplate and its inset green stone. -->
+      <path fill="#10081c" stroke="#e97827" d="M-21 24h42l4 15-7 13-18 8-18-8-7-13Z"/>
+      <path fill="#4f2040" d="M-19 29 0 44 19 29 15 47 0 56-15 47Z"/>
+      <path fill="url(#brass)" d="M-23 30-16 31 0 43 16 31 23 30 0 49ZM-20 42 0 53 20 42 18 47 0 57-18 47Z"/>
+      <path fill="#0cb986" stroke="#ffca5d" stroke-width="2" d="M-7 32 0 27 7 32 5 42 0 46-5 42Z"/>
+      <path fill="#baffc8" d="M-4 33h2v5h-2zM-2 31h3v2h-3Z"/>
+
+      <!-- Split ears, the mask, and a silver ruff rim-lit by the CRT. -->
+      <path fill="#150f2b" stroke="#29d8ff" d="M-29-10-31-33-28-38-20-36-10-27 0-29 10-27 20-36 28-38 31-33 29-10 36 1 31 0 37 8 30 7 34 14 22 16 14 24 0 29-14 24-22 16-34 14-30 7-37 8-31 0-36 1Z"/>
+      <path fill="#945775" d="M-28-33-25-35-12-25-24-17ZM28-33 25-35 12-25 24-17Z"/>
+      <path fill="#3a193d" d="M-26-30-18-24-24-20ZM26-30 18-24 24-20Z"/>
+      <path fill="#806080" d="M-27-8-12-14 0-9 12-14 27-8 32 0 26-2 33 6 26 5 30 11 20 13 10 21 0 26-10 21-20 13-30 11-26 5-33 6-26-2-32 0Z"/>
+      <path fill="#221531" d="M-29-3-12-9 0-1 12-9 29-3 26 2 30 5 16 11 0 8-16 11-30 5-26 2Z"/>
+      <path fill="#eed0bc" d="M-27 9-17 11-8 8 0 10 8 8 17 11 27 9 21 14 11 16 0 24-11 16-21 14Z"/>
+      <path fill="#fff3db" d="M-15 11-5 7H5L15 11 11 16 0 20-11 16Z"/>
+      <path fill="#10091e" d="M-5 9H5v3L0 16-5 12ZM-12 14-5 16 0 14 5 16 12 14 6 18 0 16-6 18Z"/>
+      <path fill="#fff" d="M-9 16h3v4h-2zM9 16H6v4h2Z"/>
+      <path fill="#f37dba" d="M-31 0h4v1h-4zM-33 6h7v1h-7zM25 4h6v1h-6zM19 13h7v1h-7Z"/>
+
+      <!-- Brass visor. The central aperture blinks independently of its housing. -->
+      <path fill="#170924" stroke="#ffb34f" stroke-width="2" d="M-28-12-14-20 0-24 14-20 28-12 30-4 22 3 10 4 0 9-10 4-22 3-30-4Z"/>
+      <path fill="url(#brass)" d="M-26-12-12-19 0-22 12-19 26-12 14-14 0-18-14-14ZM-27-5-15 0-8 1 0 6 8 1 15 0 27-5 23 1 10 3 0 8-10 3-23 1Z"/>
+      <path fill="#efa448" d="M-24-10h8v2h-6v2h-2zM24-10h-8v2h6v2h2zM-3-15h6v2h-6Z"/>
+      <path fill="#08ebed" d="M-26-6h3v3h-3zM23-6h3v3h-3Z"/>
+    </g>
+    <g transform="translate(0 -5)">
+      <path fill="#370620" stroke="#ffc058" stroke-width="1.5" d="M-17 0Q0-19 17 0Q0 18-17 0Z"/>
+      <g class="eye">
+        <path fill="url(#fire)" d="M-15 0Q0-16 15 0Q0 16-15 0Z"/>
+        <circle r="5.7" stroke="#ffde59" stroke-width="2.5" stroke-dasharray="1 1" fill="none"/>
+        <path fill="#2a0115" d="M0-7Q5 0 0 7Q-5 0 0-7Z"/>
+        <path fill="#fff9c9" d="M-3-4h2v2h-2zM1 2h1v2H1Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

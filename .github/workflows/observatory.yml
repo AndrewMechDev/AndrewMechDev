@@ -1,0 +1,49 @@
+name: Render the Watcher
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Read the owner’s last 365 complete UTC days
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          start=$(date -u -d '365 days ago' +%F)
+          end=$(date -u -d 'yesterday' +%F)
+          gh api graphql -f login="$LOGIN" \
+            -f from="${start}T00:00:00Z" -f to="${end}T23:59:59Z" \
+            -f query='query($login:String!, $from:DateTime!, $to:DateTime!) {
+              user(login:$login) {
+                contributionsCollection(from:$from, to:$to) {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' > "$RUNNER_TEMP/calendar.json"
+          printf 'START=%s\nEND=%s\n' "$start" "$end" >> "$GITHUB_ENV"
+
+      - name: Validate and render
+        run: |
+          python3 -B tools/observatory.py --calendar "$RUNNER_TEMP/calendar.json" \
+            --start "$START" --end "$END" --output "$RUNNER_TEMP/watcher.svg"
+
+      - name: Upload the SVG only
+        uses: actions/upload-artifact@v7
+        with:
+          name: watcher
+          path: ${{ runner.temp }}/watcher.svg
+          if-no-files-found: error
